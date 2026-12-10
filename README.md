@@ -32,7 +32,7 @@ All with **zero human intervention** required.
 ### 1. Clone & Setup
 
 ```bash
-git clone https://github.com/vedishchawla/Sentinel.git
+git clone https://github.com/dolly-balwani/Sentinel.git
 cd Sentinel
 ```
 
